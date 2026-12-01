@@ -8,6 +8,11 @@ Good Claude skills I've found, in one place. Each one stays in its author's repo
 | --- | --- | --- | --- | --- |
 | [marketing-skills](https://github.com/coreyhaines31/marketingskills) | Marketing | CRO, copywriting, SEO, paid ads, analytics, pricing, launches and more | [coreyhaines31](https://github.com/coreyhaines31) | MIT |
 | [apple-design](https://github.com/dickwu/apple-design-skill) | Design | Reviews UI/UX against Apple's Human Interface Guidelines, for native and cross-platform apps | [dickwu](https://github.com/dickwu) | MIT |
+| [anatomy](https://github.com/wheresryan22/anatomy) | Design | Interactive isometric SVG figures that explain a technical idea as a physical machine (needs Node.js 20.10+ and Chrome) | [wheresryan22](https://github.com/wheresryan22) | MIT |
+| [logo-design](https://github.com/kaankiziltug/logo-design-skill) | Design | Logo and brand-mark design from brief to production files (needs Python 3) | [kaankiziltug](https://github.com/kaankiziltug) | MIT; bundled third-party logos excluded |
+| [motionsites-web-builder](https://github.com/Motionsites-AI/claude-skill) | Design | Cinematic landing pages and hero sections from MotionSites reference designs (asks Claude to include a MotionSites credit link in its first delivery) | [Motionsites-AI](https://github.com/Motionsites-AI) | MIT; examples and media restricted |
+| [mattpocock-skills](https://github.com/mattpocock/skills) | Engineering | Workflow skills for grilling plans, specs and tickets, TDD, code review and domain modelling | [mattpocock](https://github.com/mattpocock) | MIT |
+| [humanizer](https://github.com/blader/humanizer) | Writing | Rewrites AI-sounding text so it reads like the writer without changing what it says | [blader](https://github.com/blader) | MIT |
 
 ## Install
 
@@ -22,6 +27,11 @@ Then install what you want:
 ```
 /plugin install marketing-skills@claude-skills-collection
 /plugin install apple-design@claude-skills-collection
+/plugin install anatomy@claude-skills-collection
+/plugin install logo-design@claude-skills-collection
+/plugin install motionsites-web-builder@claude-skills-collection
+/plugin install mattpocock-skills@claude-skills-collection
+/plugin install humanizer@claude-skills-collection
 ```
 
 ## Adding a skill

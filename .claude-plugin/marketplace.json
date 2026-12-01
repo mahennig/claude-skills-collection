@@ -29,6 +29,62 @@
       "category": "design",
       "homepage": "https://github.com/dickwu/apple-design-skill",
       "license": "MIT"
+    },
+    {
+      "name": "anatomy",
+      "description": "Detailed, interactive isometric SVG figures that explain a technical idea as a physical machine. Needs Node.js 20.10+ and Chrome or Chromium",
+      "source": {
+        "source": "github",
+        "repo": "wheresryan22/anatomy"
+      },
+      "skills": ["./"],
+      "category": "design",
+      "homepage": "https://github.com/wheresryan22/anatomy",
+      "license": "MIT"
+    },
+    {
+      "name": "logo-design",
+      "description": "Logo and brand-mark design from brief to production files, with a reference library and test scripts. Needs Python 3",
+      "source": {
+        "source": "github",
+        "repo": "kaankiziltug/logo-design-skill"
+      },
+      "category": "design",
+      "homepage": "https://github.com/kaankiziltug/logo-design-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "motionsites-web-builder",
+      "description": "Cinematic landing pages and hero sections built from MotionSites reference designs and media",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/Motionsites-AI/claude-skill.git",
+        "path": "plugins/motionsites-web-builder"
+      },
+      "category": "design",
+      "homepage": "https://github.com/Motionsites-AI/claude-skill"
+    },
+    {
+      "name": "mattpocock-skills",
+      "description": "Engineering workflow skills: grilling, specs and tickets, TDD, code review, domain modelling and more",
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      },
+      "category": "engineering",
+      "homepage": "https://github.com/mattpocock/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "humanizer",
+      "description": "Rewrites AI-sounding text so it reads like the writer without changing what it says",
+      "source": {
+        "source": "github",
+        "repo": "blader/humanizer"
+      },
+      "category": "writing",
+      "homepage": "https://github.com/blader/humanizer",
+      "license": "MIT"
     }
   ]
 }
