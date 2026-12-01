@@ -1,0 +1,34 @@
+{
+  "name": "claude-skills-collection",
+  "owner": {
+    "name": "mahennig"
+  },
+  "metadata": {
+    "description": "Curated list of the best Claude skills"
+  },
+  "plugins": [
+    {
+      "name": "marketing-skills",
+      "description": "Marketing skills: CRO, copywriting, SEO, paid ads, analytics, pricing, launches and more",
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      },
+      "category": "marketing",
+      "homepage": "https://github.com/coreyhaines31/marketingskills",
+      "license": "MIT"
+    },
+    {
+      "name": "apple-design",
+      "description": "UI/UX design review based on Apple's Human Interface Guidelines, for native and cross-platform apps",
+      "source": {
+        "source": "github",
+        "repo": "dickwu/apple-design-skill"
+      },
+      "skills": ["./"],
+      "category": "design",
+      "homepage": "https://github.com/dickwu/apple-design-skill",
+      "license": "MIT"
+    }
+  ]
+}
