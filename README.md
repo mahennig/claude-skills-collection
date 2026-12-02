@@ -13,6 +13,8 @@ Good Claude skills I've found, in one place. Each one stays in its author's repo
 | [motionsites-web-builder](https://github.com/Motionsites-AI/claude-skill) | Design | Cinematic landing pages and hero sections from MotionSites reference designs (asks Claude to include a MotionSites credit link in its first delivery) | [Motionsites-AI](https://github.com/Motionsites-AI) | MIT; examples and media restricted |
 | [mattpocock-skills](https://github.com/mattpocock/skills) | Engineering | Workflow skills for grilling plans, specs and tickets, TDD, code review and domain modelling | [mattpocock](https://github.com/mattpocock) | MIT |
 | [humanizer](https://github.com/blader/humanizer) | Writing | Rewrites AI-sounding text so it reads like the writer without changing what it says | [blader](https://github.com/blader) | MIT |
+| [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Design | 99 code-rendered film styles with a style prompt and demo film each; your agent directs, draws, scores and mixes a short film (needs Node 20+, ffmpeg 7+, Python 3.11+; downloads the style library and packages on first run) | [lemomo-ai](https://github.com/lemomo-ai) | MIT code; docs CC BY-NC 4.0, commercial use needs a licence |
+| [impeccable](https://github.com/pbakaus/impeccable) | Design | Design commands for AI coding agents to improve and check UIs, plus a detector with 62 rules for AI-typical design patterns (installs edit and stop hooks that run a downloaded engine binary) | [pbakaus](https://github.com/pbakaus) | Apache 2.0 |
 
 ## Install
 
@@ -32,6 +34,8 @@ Then install what you want:
 /plugin install motionsites-web-builder@claude-skills-collection
 /plugin install mattpocock-skills@claude-skills-collection
 /plugin install humanizer@claude-skills-collection
+/plugin install lemo-opuscar@claude-skills-collection
+/plugin install impeccable@claude-skills-collection
 ```
 
 ## Adding a skill

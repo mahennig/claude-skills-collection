@@ -85,6 +85,30 @@
       "category": "writing",
       "homepage": "https://github.com/blader/humanizer",
       "license": "MIT"
+    },
+    {
+      "name": "lemo-opuscar",
+      "description": "Make a short film in one of 99 code-rendered styles: your agent directs, draws, scores and mixes it. Needs Node 20+, ffmpeg 7+ and Python 3.11+",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/lemomo-ai/lemo-opuscar.git",
+        "path": "plugin"
+      },
+      "category": "design",
+      "homepage": "https://github.com/lemomo-ai/lemo-opuscar",
+      "license": "MIT AND CC-BY-NC-4.0"
+    },
+    {
+      "name": "impeccable",
+      "description": "Design commands for AI coding agents to improve and check UIs, with a 62-rule detector for AI-typical design patterns",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/pbakaus/impeccable.git",
+        "path": "plugin"
+      },
+      "category": "design",
+      "homepage": "https://github.com/pbakaus/impeccable",
+      "license": "Apache-2.0"
     }
   ]
 }
