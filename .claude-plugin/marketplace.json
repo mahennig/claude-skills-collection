@@ -109,6 +109,30 @@
       "category": "design",
       "homepage": "https://github.com/pbakaus/impeccable",
       "license": "Apache-2.0"
+    },
+    {
+      "name": "last30days",
+      "description": "Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket and more, ranked by real engagement, into one cited brief. Needs Node and Python 3; some sources need API keys",
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
+      },
+      "category": "research",
+      "homepage": "https://github.com/mvanhorn/last30days-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "voicestudio",
+      "description": "Speech generation, voice cloning and design, transcription and dubbing through a locally running VoiceStudio app (REST API or MCP). Needs the VoiceStudio app",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/debpalash/VoiceStudio.git",
+        "path": "skills/voicestudio"
+      },
+      "skills": ["./"],
+      "category": "audio",
+      "homepage": "https://github.com/debpalash/VoiceStudio",
+      "license": "AGPL-3.0"
     }
   ]
 }

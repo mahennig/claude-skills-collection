@@ -15,6 +15,8 @@ Good Claude skills I've found, in one place. Each one stays in its author's repo
 | [humanizer](https://github.com/blader/humanizer) | Writing | Rewrites AI-sounding text so it reads like the writer without changing what it says | [blader](https://github.com/blader) | MIT |
 | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | Design | 99 code-rendered film styles with a style prompt and demo film each; your agent directs, draws, scores and mixes a short film (needs Node 20+, ffmpeg 7+, Python 3.11+; downloads the style library and packages on first run) | [lemomo-ai](https://github.com/lemomo-ai) | MIT code; docs CC BY-NC 4.0, commercial use needs a licence |
 | [impeccable](https://github.com/pbakaus/impeccable) | Design | Design commands for AI coding agents to improve and check UIs, plus a detector with 62 rules for AI-typical design patterns (installs edit and stop hooks that run a downloaded engine binary) | [pbakaus](https://github.com/pbakaus) | Apache 2.0 |
+| [last30days](https://github.com/mvanhorn/last30days-skill) | Research | Researches a topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket and more, ranks results by real engagement and writes one cited brief (needs Node and Python 3; some sources need API keys; installs a Stop hook that archives briefs locally) | [mvanhorn](https://github.com/mvanhorn) | MIT |
+| [voicestudio](https://github.com/debpalash/VoiceStudio) | Audio | Speech generation, voice cloning and design, transcription and dubbing through a locally running VoiceStudio app, via its REST API or MCP server (needs the VoiceStudio app) | [debpalash](https://github.com/debpalash) | AGPL-3.0; default model weights non-commercial |
 
 ## Install
 
@@ -36,6 +38,8 @@ Then install what you want:
 /plugin install humanizer@claude-skills-collection
 /plugin install lemo-opuscar@claude-skills-collection
 /plugin install impeccable@claude-skills-collection
+/plugin install last30days@claude-skills-collection
+/plugin install voicestudio@claude-skills-collection
 ```
 
 ## Adding a skill
